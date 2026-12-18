@@ -9,6 +9,8 @@ use Bungalows\Validation;
 use Bungalows\Disponibilite;
 use Bungalows\TarificationNuits;
 use Bungalows\Devis;
+use Bungalows\ReservationSure;
+use Bungalows\Annulation;
 
 Flight::set("flight.views.path", __DIR__ . "/../app/views");
 
@@ -79,6 +81,15 @@ Flight::route("POST /devis", function (): void {
         return;
     }
     page(["saisie" => $d, "resultat" => Devis::calculer($db, $d, $jour, $t)]);
+});
+
+Flight::route("POST /reserver", function (): void {
+    $r = ReservationSure::reserver(Base::ouvrir(), demande(), jourDuFormulaire());
+    page(["message" => ["type" => $r["ok"] ? "ok" : "erreur", "texte" => $r["message"]]]);
+});
+Flight::route("POST /annuler/@id", function (int $id): void {
+    $r = Annulation::annuler(Base::ouvrir(), $id, jourDuFormulaire());
+    page(["message" => ["type" => $r["ok"] ? "ok" : "erreur", "texte" => $r["message"]]]);
 });
 
 Flight::start();
