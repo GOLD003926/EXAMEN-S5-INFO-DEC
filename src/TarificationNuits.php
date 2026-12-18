@@ -43,7 +43,8 @@ final class TarificationNuits
         $sousTotal = 0;
         foreach ($nuits as $n) {
             $saison = self::coefficient($n);
-            $w = (int) new \DateTimeImmutable($n)->format("N");
+            $date = new \DateTimeImmutable($n);
+            $w = (int) $date->format("N");
             $weekend = $w === 5 || $w === 6 ? 120 : 100;
             $prix = intdiv((int) $base * $saison * $weekend + 5000, 10000);
             $detail[] = [$n, $prix];
