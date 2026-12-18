@@ -1,30 +1,41 @@
-# Journal de bord individuel (exemple rempli)
+# Journal de bord individuel
 
-**Nom et prénom :** RAKOTO Andrianina
-**Numéro étudiant :** ETU1
-**Binôme avec :** RASOA Miora (ETU2)
+**Nom et prénom :** RAFANOMEZANTSOA JEAN JACQUES GOLDMAN
+**Numéro étudiant :** ETU3926
+**Binôme avec :** RAKOTONDRANJATO TIANA NANDRANDRAINA (ETU3890)
+
+## Mode d'emploi
+
+1. Copiez ce modèle sous le nom `journal-ETU` suivi de **votre** numéro, par exemple `journal/journal-ETU1234.md`. Chaque personne du binôme tient **son propre** journal : deux fichiers, aucun conflit à la fusion.
+2. Remplissez-le **au fil du travail**, une ligne par commit important (au moins un par tâche, et un par relecture croisée).
+3. Le hash s'obtient avec `git log --oneline` : recopiez les 7 premiers caractères du commit qui contient le travail décrit. Il n'est connu qu'après le commit : ajoutez-le au journal, puis validez le journal dans le commit suivant.
+4. Validez et poussez le fichier avec le reste (`git push`) : il fait partie du dépôt public.
+
+Messages de commit : une phrase courte en français, à l'infinitif ou au nom. Exemple : `Ajout du contrôle de capacité`.
 
 ## Journal
 
-| N° | Date et heure | Niveau | Tâche réalisée | Hash du commit | Jeu d'essai vérifié | Remarque |
-|---|---|---|---|---|---|---|
-| 1 | 18/12 11h20 | 1 | Validation des dates (R1) | `91d2e6c` | Départ = arrivée : refus | `2027-2-5` acceptée à tort, lecture stricte du format |
-| 2 | 18/12 11h40 | 1 | Contrôle de capacité et d'adulte (R3, R4) | `c05a7b1` | Vanille 2 / 5 enfants : refus | Arrondi supérieur oublié au premier essai |
-| 3 | 18/12 12h05 | 1 | Route `POST /devis`, affichage des refus | `2a6b9c0` | 15 essais du niveau 1 | Tous réussis sauf la date invalide, testée avec `curl` |
-| 4 | 18/12 12h20 | 2 | Saison de chaque nuit (R5) | `e90d41b` | 1er mai, 14 juillet, 15 décembre | Haute saison de fin d'année : `ou`, pas `et` |
-| 5 | 18/12 12h50 | 2 | Prix d'une nuit, week-end, arrondi entier (R6) | `18f7a5d` | Vanille vendredi 5 février : 216 000 | Calcul en entiers, plus de `float` |
+| N°  | Date et heure | Niveau | Tâche réalisée                                                      | Hash du commit | Jeu d'essai vérifié | Remarque |
+| --- | ------------- | ------ | ------------------------------------------------------------------- | -------------- | ------------------- | -------- |
+| 0   | 18/12 13h12   | 1      | Validation R1, R3 et R4 (dates, capacité, adultes, durée maximale). | `80565f6`      |                     |          |
+| 1   | 18/12 13h25   | 1      | Ajout de la route de devis niveau 1                                 | `040faa2`      |                     |          |
+| 2   |               |        |                                                                     |                |                     |          |
+| 3   |               |        |                                                                     |                |                     |          |
 
 ## Relectures croisées
 
+À la fin de chaque niveau, relisez le code de votre binôme et notez ici une remarque.
+
 | Niveau | Hash relu | Remarque faite à l'autre | Suite donnée (hash) |
-|---|---|---|---|
-| 1 | `b73c0d8` | La requête compte deux fois les fermetures qui touchent une réservation | `7d8e3f4` |
-| 2 | `3b5a8f1` | Le pourcentage de fidélité est écrit en dur à deux endroits | `f6e07c3` |
+| ------ | --------- | ------------------------ | ------------------- |
+| 1      |           |                          |                     |
+| 2      |           |                          |                     |
+| 3      |           |                          |                     |
 
 ## Étiquettes de fin de niveau posées par moi
 
 | Niveau | Étiquette Git | Hash |
-|---|---|---|
-| 1 | `niveau-1` | `2a6b9c0` |
-| 2 | | |
-| 3 | | |
+| ------ | ------------- | ---- |
+| 1      | `niveau-1`    |      |
+| 2      | `niveau-2`    |      |
+| 3      | `niveau-3`    |      |
