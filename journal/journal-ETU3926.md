@@ -24,7 +24,7 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 | 4   | 18/12 14h05   | 2      | fix tarification nuit error parenthese kely                         | `f417f8b`      |                     |          |
 | 5   | 18/12 14h20   | 3      | Ajout du calcul des annulations                                     | `c5e8fc9`      |                     |          |
 | 6   | 18/12 14h31   | 3      | Ajout des routes de réservation et annulation                       | `ccc5074`      |                     |          |
-| 7   | 18/12 14h40   | 3      | fix annulation erreur dans route                                    | ``             |                     |          |
+| 7   | 18/12 14h40   | 3      | fix annulation erreur dans route                                    | `fc715dd`      |                     |          |
 
 ## Relectures croisées
 
