@@ -18,7 +18,7 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 | N°  | Date et heure | Niveau | Tâche réalisée                                                      | Hash du commit | Jeu d'essai vérifié | Remarque |
 | --- | ------------- | ------ | ------------------------------------------------------------------- | -------------- | ------------------- | -------- |
 | 0   | 18/12 13h12   | 1      | Validation R1, R3 et R4 (dates, capacité, adultes, durée maximale). | `80565f6`      |                     |          |
-| 1   |               |        |                                                                     |                |                     |          |
+| 1   | 18/12 13h25   | 1      | Ajout de la route de devis niveau 1                                 | `040faa2`      |                     |          |
 | 2   |               |        |                                                                     |                |                     |          |
 | 3   |               |        |                                                                     |                |                     |          |
 
