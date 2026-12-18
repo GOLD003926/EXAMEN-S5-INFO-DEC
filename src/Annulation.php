@@ -12,8 +12,8 @@ final class Annulation
         if (Dates::lire($jour) === null) {
             return ["ok" => false, "message" => "La date d’annulation est invalide."];
         }
-        $db->beginTransaction();
         try {
+            $db->beginTransaction();
             $q = $db->prepare("SELECT * FROM reservation WHERE id=?");
             $q->execute([$id]);
             $r = $q->fetch();

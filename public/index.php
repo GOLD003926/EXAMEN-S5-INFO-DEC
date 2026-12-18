@@ -87,9 +87,16 @@ Flight::route("POST /reserver", function (): void {
     $r = ReservationSure::reserver(Base::ouvrir(), demande(), jourDuFormulaire());
     page(["message" => ["type" => $r["ok"] ? "ok" : "erreur", "texte" => $r["message"]]]);
 });
-Flight::route("POST /annuler/@id", function (int $id): void {
-    $r = Annulation::annuler(Base::ouvrir(), $id, jourDuFormulaire());
-    page(["message" => ["type" => $r["ok"] ? "ok" : "erreur", "texte" => $r["message"]]]);
+
+Flight::route("POST /annuler/@id", function ($id): void {
+    $r = Annulation::annuler(Base::ouvrir(), (int) $id, jourDuFormulaire());
+
+    page([
+        "message" => [
+            "type" => $r["ok"] ? "ok" : "erreur",
+            "texte" => $r["message"],
+        ],
+    ]);
 });
 
 Flight::start();
