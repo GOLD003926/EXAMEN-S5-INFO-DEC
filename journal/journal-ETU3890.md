@@ -22,7 +22,7 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 | 2 | 18/12 13h48 | 2 | Calcul du devis complet | `79603fc` | | |
 | 3 | 18/12 14h02 | 2 | Intégration du niveau 2 | `2064c54` | | Misy erreur kely eo amle calcule de devis |
 | 4 | 18/12 14h22 | 3 | Ajout de la réservation transactionnelle | `d736d1f` | | |
-| 5 | 18/12 14h25 | 3 | Ajout de la démonstration de concurrence | `` | | |
+| 5 | 18/12 14h25 | 3 | Ajout de la démonstration de concurrence | `04e9410` | | |
 
 ## Relectures croisées
 
