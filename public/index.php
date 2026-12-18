@@ -7,6 +7,8 @@ require __DIR__ . "/../vendor/autoload.php";
 use Bungalows\Base;
 use Bungalows\Validation;
 use Bungalows\Disponibilite;
+use Bungalows\TarificationNuits;
+use Bungalows\Devis;
 
 Flight::set("flight.views.path", __DIR__ . "/../app/views");
 
@@ -67,15 +69,16 @@ Flight::route("POST /devis", function (): void {
     if (!$erreurs && !Disponibilite::estLibre($db, $d["id_bungalow"], $d["arrivee"], $d["depart"])) {
         $erreurs[] = "Le bungalow n'est pas disponible pour ces dates.";
     }
-    page([
-        "saisie" => $d,
-        "resultat" => [
-            "erreurs" => $erreurs,
-            "lignes" => $erreurs ? [] : [["Résultat", "demande acceptable"]],
-            "detail" => [],
-            "reservable" => false,
-        ],
-    ]);
+    if ($erreurs) {
+        page(["saisie" => $d, "resultat" => ["erreurs" => $erreurs, "lignes" => [], "detail" => [], "reservable" => false]]);
+        return;
+    }
+    $t = TarificationNuits::calculer($db, $d, $jour);
+    if ($t["erreurs"]) {
+        page(["saisie" => $d, "resultat" => ["erreurs" => $t["erreurs"], "lignes" => [], "detail" => [], "reservable" => false]]);
+        return;
+    }
+    page(["saisie" => $d, "resultat" => Devis::calculer($db, $d, $jour, $t)]);
 });
 
 Flight::start();
