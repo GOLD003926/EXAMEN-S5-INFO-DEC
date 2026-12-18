@@ -1,22 +1,23 @@
-# Journal d'usage de l'IA individuel (exemple rempli)
+# Journal d'usage de l'IA individuel
 
-**Nom et prénom :** RASOA Miora
-**Numéro étudiant :** ETU2
-**Binôme avec :** RAKOTO Andrianina (ETU1)
+**Nom et prénom :** RAKOTONDRANJATO Tiana Nandrandraina
+
+**Numéro étudiant :** ETU3890
+
+**Binôme avec :** RAFANOMEZANTSOA Jean Jacques Goldman (ETU3926)
 
 ## Journal
 
 | N° | Heure | Outil et modèle | Demande (résumé en une phrase) | Réponse : gardée, modifiée ou rejetée | Vos modifications | Vérification faite (jeu d'essai, relecture) | Hash du commit |
 |---|---|---|---|---|---|---|---|
-| 1 | 10h50 | Assistant X, modèle Y | Différence entre `BEGIN` et `BEGIN IMMEDIATE` en SQLite | Gardée (explication) | Aucune, réécrit à ma façon dans `NOTES.md` | Essai à la main avec deux connexions | `4e1f9a2` |
-| 2 | 12h30 | Assistant X, modèle Y | Écrire tout le calcul du devis | **Rejetée** | Code à base de nombres à virgule : réécrit en entiers | Vanille vendredi 5 février : 216 000 Ar | `18f7a5d` |
-| 3 | 13h40 | Assistant X, modèle Y | Cas de test pour la remise de fidélité | Modifiée | Un cas donnait 5 % en haute saison, contraire à R9 : supprimé | Exemples C, D, D2, E de l'énoncé | `3b5a8f1` |
+| 1 | 13h49 | GitHub Copilot, GPT-6 Luna | M’aider à diagnostiquer un résultat de devis qui ne correspondait pas à ce que j’attendais, sans réécrire toute la classe. | Les pistes de vérification ont été gardées ; j’ai suivi les calculs étape par étape plutôt que de reprendre un bloc de code. | J’ai conservé mon implémentation et vérifié les montants en entiers ainsi que l’arrondi. | Comparaison du détail et du total avec les cas de tarification de l’énoncé. | `79603fc` |
+| 2 | 14h23 | GitHub Copilot, GPT-6 Luna | M’expliquer comment éviter qu’une erreur pendant une réservation laisse une transaction ouverte ou valide une demande refusée. | Explication gardée pour corriger l’ordre de la transaction et prévoir le retour arrière en cas d’exception. | J’ai appliqué le principe à ma méthode : verrou avant le contrôle, puis commit ou rollback selon le résultat. | Réservation du même bungalow deux fois et essai de concurrence avec deux connexions. | `d736d1f` |
 
 ## Bilan personnel
 
-1. L'IA a écrit le devis avec des nombres à virgule. Le résultat donnait 215 999,99 au lieu de 216 000 sur une nuit de week-end.
-2. J'ai compris pourquoi la transaction doit commencer avant la vérification de disponibilité.
-3. R10 : les remises ne se cumulent pas, la plus forte gagne, la longue durée l'emporte à égalité.
+1. J’ai surtout utilisé l’IA pour m’aider à comprendre et corriger des erreurs, pas pour lui demander de générer les classes du projet.
+2. Les réponses m’ont donné des pistes de diagnostic ; j’ai vérifié les changements avec les règles et les essais du TP avant de les garder.
+3. Je peux expliquer pourquoi il faut vérifier la disponibilité et enregistrer la réservation dans la même transaction, ainsi que l’importance du rollback si une étape échoue.
 
 ## Déclaration
 
