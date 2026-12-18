@@ -19,7 +19,7 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 |---|---|---|---|---|---|---|
 | 0 | 18/12 13h17 | 1 | Ajout du contrôle de disponibilité | `b1f4550` | | |
 | 1 | 18/12 13h30 | 1 | Intégration du niveau 1 | `ef4c59f` | | Mety tsara le validation |
-| 2 | | | | | | |
+| 2 | 18/12 13h48 | 2 | Calcul du devis complet | | | |
 | 3 | | | | | | |
 
 ## Relectures croisées
