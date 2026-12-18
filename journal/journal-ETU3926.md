@@ -20,7 +20,7 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 | 0   | 18/12 13h12   | 1      | Validation R1, R3 et R4 (dates, capacité, adultes, durée maximale). | `80565f6`      |                     |          |
 | 1   | 18/12 13h25   | 1      | Ajout de la route de devis niveau 1                                 | `040faa2`      |                     |          |
 | 2   | 18/12 13h46   | 2      | Calcul des prix par nuit                                            | `a2bd47a`      |                     |          |
-| 3   |               |        |                                                                     |                |                     |          |
+| 3   | 18/12 13h55   | 2      | Integration du devis niveau 2                                       | `e59ae6e`      |                     |          |
 
 ## Relectures croisées
 
