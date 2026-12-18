@@ -32,14 +32,14 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 
 | Niveau | Hash relu | Remarque faite à l'autre | Suite donnée (hash) |
 | ------ | --------- | ------------------------ | ------------------- |
-| 1      |           |                          |                     |
-| 2      |           |                          |                     |
-| 3      |           |                          |                     |
+| 1      | `b1f4550` | J'ai regardé la requête de disponibilité et le cas où un client arrive le jour du départ d'un autre. Les périodes ne se chevauchent pas dans ce cas, donc je n'ai pas demandé de correction. | `a27f9c1` |
+| 2      | `79603fc` | En relisant le devis, j'ai vérifié que les remises ne s'additionnent pas et que l'acompte reste plafonné au net. On a aussi repéré une petite erreur de parenthèse dans le calcul du prix des nuits avant de valider le niveau. | `f417f8b` |
+| 3      | `d736d1f` | J'ai vérifié que la réservation prend le verrou avant le contrôle de disponibilité. La remarque qui restait concernait la route d'annulation; elle a été corrigée avant la fusion finale. | `fc715dd` |
 
 ## Étiquettes de fin de niveau posées par moi
 
 | Niveau | Étiquette Git | Hash |
 | ------ | ------------- | ---- |
-| 1      | `niveau-1`    |      |
-| 2      | `niveau-2`    |      |
-| 3      | `niveau-3`    |      |
+| 1      | `niveau-1`    | `a27f9c1` |
+| 2      | `niveau-2`    | `af31f00` |
+| 3      | `niveau-3`    | `f1a6005` |
